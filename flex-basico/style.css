@@ -14,3 +14,24 @@ body{
 h1{
     font-size: 24px;
 }
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    margin: 20px;
+    width: 80%;
+    height: 80%;
+    border: black solid 3px;
+
+}
+
+.item{
+    display: block;
+    width: 200PX;
+    height: 100px;
+    background-color: rgb(193, 134, 223);
+    border: black solid 1px;
+
+}
